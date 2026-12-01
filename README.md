@@ -11,8 +11,6 @@ Il couvre toute la chaîne de traitement :
 3. **Entrepôt de données** : LightAdventureWorksDW, hébergé sur SQL Server (géré avec SSMS)
 4. **Restitution** : reporting et visualisation avec Power BI
 
-Projet réalisé dans le cadre des TP2 et TP3 (ESI, 3A).
-
 ---
 
 ## Schéma de la pipeline
@@ -97,8 +95,6 @@ RESTORE DATABASE AdventureWorks2025
 FROM DISK = N'C:\...\Backup\AdventureWorks2025.bak'
 WITH RECOVERY;
 ```
-
-> Le fichier `.bak` n'est pas versionné dans ce dépôt (trop volumineux).
 
 ---
 
